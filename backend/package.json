@@ -1,0 +1,23 @@
+{
+  "name": "vpn-master-backend",
+  "version": "1.0.0",
+  "description": "VPN Master backend API server",
+  "main": "src/main.js",
+  "type": "module",
+  "scripts": {
+    "bundle": "node scripts/bundle-proxy-utils.js",
+    "start": "node scripts/rebuild-bundle.cjs && node src/main.js",
+    "dev": "node --watch src/main.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "nanoid": "^5.0.7",
+    "node-fetch": "^3.3.2"
+  },
+  "imports": {
+    "@/*": ["../../Sub-Store/backend/src/*"]
+  },
+  "packageManager": "pnpm@10.33.0"
+}

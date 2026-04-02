@@ -1,0 +1,25 @@
+# dependencies
+node_modules/
+
+# build output
+*.min.js
+
+# env files
+.env
+.env.local
+
+# editor
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+
+# share store data
+backend/data/
+
+# Vite build
+frontend/dist/
+
+# Reference project (has its own git history)
+Sub-Store/
